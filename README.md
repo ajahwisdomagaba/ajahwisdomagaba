@@ -8,7 +8,7 @@
 #### Full-Stack Software Engineer · Computer Science Student
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=750&height=50&lines=Full-Stack+Software+Engineer;Backend+APIs+with+Node.js+%26+Django;Frontend+with+React.js;TechCrush+Backend+Bootcamp+Graduate;Computer+Science+%7C+Ambrose+Ali+University;Building+from+Lagos%2C+Nigeria" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=750&height=50&lines=Full-Stack+Software+Engineer;Building+SwiftHub+%E2%80%94+gifting+%2B+wallet+commerce;React+%2B+Hono+%2B+Prisma+%2B+PostgreSQL;Backend+APIs+with+Node.js+%26+Django;TechCrush+Backend+Bootcamp+Graduate;Building+from+Lagos%2C+Nigeria" alt="Typing SVG" />
 </a>
 
 </div>
@@ -20,6 +20,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ajahwisdomagaba)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ajahwisdomagaba@gmail.com)
+[![SwiftHub](https://img.shields.io/badge/SwiftHub-0d308c?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ajahwisdomagaba/swifthub)
 [![NYSC-Connect](https://img.shields.io/badge/NYSC--Connect-46A758?style=for-the-badge&logo=render&logoColor=white)](https://nysc-connect.onrender.com)
 [![BudgetBasics](https://img.shields.io/badge/BudgetBasics-00AD9F?style=for-the-badge&logo=netlify&logoColor=white)](https://budgetbasicstw.netlify.app/)
 
@@ -47,7 +48,7 @@
 
 I'm **Ajah Wisdom Agaba** — a **full-stack software engineer** and **Computer Science** student at **Ambrose Ali University**, expected to graduate in **2027**. I work from **Lagos, Nigeria**.
 
-I completed the **15-week TechCrush Backend Development Bootcamp** (finished **22 October 2026**, certificate **TEC-B38A1291**) and built **NYSC-Connect** as the bootcamp project. Alongside that, I trained in full-stack development at **Aptech Education, Lekki**, and I design and build web experiences for **SwiftSMS**.
+I completed the **15-week TechCrush Backend Development Bootcamp** (finished **22 October 2026**, certificate **TEC-B38A1291**) and built **NYSC-Connect** as the bootcamp project. I'm currently shipping **[SwiftHub](https://github.com/ajahwisdomagaba/swifthub)** — a full-stack gifting commerce app (shop, wallet, admin, email flows) on React, Hono, Prisma, and PostgreSQL. Alongside that, I trained in full-stack development at **Aptech Education, Lekki**, and I design and build web experiences for **SwiftSMS**.
 
 I also write technical notes, including a **JavaScript handbook** and an **Automata Theory study guide**.
 
@@ -59,12 +60,13 @@ I also write technical notes, including a **JavaScript handbook** and an **Autom
 ```yaml
 name:        Ajah Wisdom Agaba
 role:        Full-Stack Software Engineer
-focus:       APIs · Auth · Data · Product
+focus:       APIs · Auth · Commerce · Product
 base:        Lagos, Nigeria
 education:   B.Sc. Computer Science, 2027
 bootcamp:    TechCrush Backend, 15 weeks
+building:    SwiftHub
 experience:  Aptech · SwiftSMS
-stack:       Node.js · Django · SQL/NoSQL
+stack:       React · Hono · Prisma · Node · Django
 ```
 
 </td>
@@ -83,6 +85,7 @@ stack:       Node.js · Django · SQL/NoSQL
 <td width="50%" valign="top">
 
 ### 🛠️ Building
+- 🎁 **[SwiftHub](https://github.com/ajahwisdomagaba/swifthub)** — gifting shop, wallet, admin, and email templates (React · Hono · Prisma · Postgres)
 - 🔌 **NYSC-Connect** — role-based APIs for corps member workflows
 - 📋 **Job application tracker** — six-stage lifecycle with seeker and recruiter access
 - 📝 **Django blog** — authenticated publishing, roles, and an admin
@@ -92,6 +95,7 @@ stack:       Node.js · Django · SQL/NoSQL
 <td width="50%" valign="top">
 
 ### 🌱 Learning & Exploring
+- 💳 **Payments** and production mail delivery for commerce apps
 - 🔐 **Access control** and JWT authentication patterns
 - 🗄️ **Data modelling** across MongoDB, PostgreSQL, and MySQL
 - 🧩 **Django REST Framework** and clearer API boundaries
@@ -147,7 +151,12 @@ stack:       Node.js · Django · SQL/NoSQL
 
 **🧬 APIs · Auth · Product**
 
+![TypeScript](https://img.shields.io/badge/TypeScript-1A1A2E?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-1A1A2E?style=flat-square&logo=react&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-1A1A2E?style=flat-square&logo=vite&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-1A1A2E?style=flat-square&logo=nodedotjs&logoColor=white)
+![Hono](https://img.shields.io/badge/Hono-1A1A2E?style=flat-square&logo=hono&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-1A1A2E?style=flat-square&logo=prisma&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-1A1A2E?style=flat-square&logo=express&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-1A1A2E?style=flat-square&logo=django&logoColor=white)
 ![Django REST](https://img.shields.io/badge/Django%20REST-1A1A2E?style=flat-square&logo=django&logoColor=white)
@@ -160,6 +169,7 @@ stack:       Node.js · Django · SQL/NoSQL
 
 **☁️ Cloud**
 
+![Render](https://img.shields.io/badge/Render-1A1A2E?style=flat-square&logo=render&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-1A1A2E?style=flat-square&logo=googlecloud&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-1A1A2E?style=flat-square&logo=docker&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-1A1A2E?style=flat-square&logo=amazonaws&logoColor=white)
@@ -176,10 +186,11 @@ stack:       Node.js · Django · SQL/NoSQL
 
 ### 🤝 Projects On GitHub
 
-> Public repositories — backends, a blog, and a student finance app. Each one is work I can walk through.
+> Public repositories — commerce, backends, a blog, and a student finance app. Each one is work I can walk through.
 
 | 🔗 Repository | 🛠️ Stack | 📦 What I Built |
 |:---|:---|:---|
+| **[swifthub](https://github.com/ajahwisdomagaba/swifthub)** | React, TypeScript, Vite, Hono, Prisma, PostgreSQL, Render | Full-stack gifting commerce: ~197-product catalog, wallet checkout, admin, referrals/tiers, and email templates (promo, welcome, password reset). |
 | **[NYSC-CONNECT](https://github.com/ajahwisdomagaba/NYSC-CONNECT)** | Node.js, Express, MongoDB, JWT, Cloudinary | Bootcamp capstone. Role-based APIs for corps member profiles, lodge discovery, admin verification, and checked uploads. [Live API](https://nysc-connect.onrender.com) |
 | **[job-application-tracking](https://github.com/ajahwisdomagaba/job-application-tracking)** | Node.js, Express, MongoDB, JWT, Cloudinary | Six stages — Saved, Applied, Interview, Offer, Rejected, Withdrawn — with separate access for job seekers and recruiters. |
 | **[Blog](https://github.com/ajahwisdomagaba/Blog)** | Python, Django, SQLite/MySQL | Blog application. Signed-in authors publish posts, with role-based authoring, CRUD, migrations, and an admin. |
@@ -196,9 +207,9 @@ stack:       Node.js · Django · SQL/NoSQL
 
 <div align="center">
 
+[![SwiftHub](https://github-readme-stats.vercel.app/api/pin/?username=ajahwisdomagaba&repo=swifthub&theme=react&hide_border=true&bg_color=0D1117&icon_color=f67e03&title_color=58A6FF)](https://github.com/ajahwisdomagaba/swifthub)
 [![NYSC-Connect](https://github-readme-stats.vercel.app/api/pin/?username=ajahwisdomagaba&repo=NYSC-CONNECT&theme=react&hide_border=true&bg_color=0D1117&icon_color=1DA1F2&title_color=58A6FF)](https://github.com/ajahwisdomagaba/NYSC-CONNECT)
 [![Job Application Tracker](https://github-readme-stats.vercel.app/api/pin/?username=ajahwisdomagaba&repo=job-application-tracking&theme=react&hide_border=true&bg_color=0D1117&icon_color=1DA1F2&title_color=58A6FF)](https://github.com/ajahwisdomagaba/job-application-tracking)
-[![Django Blog](https://github-readme-stats.vercel.app/api/pin/?username=ajahwisdomagaba&repo=Blog&theme=react&hide_border=true&bg_color=0D1117&icon_color=1DA1F2&title_color=58A6FF)](https://github.com/ajahwisdomagaba/Blog)
 [![BudgetBasics](https://github-readme-stats.vercel.app/api/pin/?username=ajahwisdomagaba&repo=BudgetBasics&theme=react&hide_border=true&bg_color=0D1117&icon_color=1DA1F2&title_color=58A6FF)](https://github.com/ajahwisdomagaba/BudgetBasics)
 
 </div>
@@ -264,6 +275,7 @@ stack:       Node.js · Django · SQL/NoSQL
 
 ### 🛠️ Experience
 🏫 **Aptech Education, Lekki** — full-stack trainee, Jun–Nov 2026 <br>
+🎁 **SwiftHub** — full-stack gifting commerce (in progress) <br>
 🎨 **SwiftSMS** — freelance design and web development, Jan 2026–present <br>
 🔌 **NYSC-Connect** — bootcamp backend project <br>
 📍 Based in **Lagos, Nigeria**
@@ -285,6 +297,7 @@ stack:       Node.js · Django · SQL/NoSQL
 
 [![GitHub](https://img.shields.io/badge/Follow%20on%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ajahwisdomagaba)
 [![Email](https://img.shields.io/badge/Email%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ajahwisdomagaba@gmail.com)
+[![SwiftHub](https://img.shields.io/badge/Open%20SwiftHub-0d308c?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ajahwisdomagaba/swifthub)
 [![NYSC-Connect](https://img.shields.io/badge/Open%20NYSC--Connect-46A758?style=for-the-badge&logo=render&logoColor=white)](https://nysc-connect.onrender.com)
 
 </div>
