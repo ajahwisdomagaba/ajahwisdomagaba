@@ -211,25 +211,6 @@ live:        theswiftsms.com
 
 <div align="center">
 
-### SwiftSMS — [Live preview → theswiftsms.com](https://theswiftsms.com)
-
-<a href="https://theswiftsms.com">
-  <img src="https://raw.githubusercontent.com/ajahwisdomagaba/ajahwisdomagaba/main/assets/projects/swiftsms-landing.png" alt="SwiftSMS landing preview" width="820" />
-</a>
-
-<br/>
-
-<a href="https://theswiftsms.com">
-  <img src="https://raw.githubusercontent.com/ajahwisdomagaba/ajahwisdomagaba/main/assets/projects/swiftsms-dashboard.png" alt="SwiftSMS dashboard preview" width="820" />
-</a>
-
-<br/><br/>
-
-[![Live Site](https://img.shields.io/badge/Live%20Site-theswiftsms.com-0b2e8f?style=for-the-badge)](https://theswiftsms.com)
-[![Source](https://img.shields.io/badge/Source-SwiftSms-181717?style=for-the-badge&logo=github)](https://github.com/ajahwisdomagaba/SwiftSms)
-
-<br/>
-
 [![SwiftSMS](https://github-readme-stats.vercel.app/api/pin/?username=ajahwisdomagaba&repo=SwiftSms&theme=react&hide_border=true&bg_color=0D1117&icon_color=f77f00&title_color=58A6FF)](https://github.com/ajahwisdomagaba/SwiftSms)
 [![SwiftHub](https://github-readme-stats.vercel.app/api/pin/?username=ajahwisdomagaba&repo=swifthub&theme=react&hide_border=true&bg_color=0D1117&icon_color=f67e03&title_color=58A6FF)](https://github.com/ajahwisdomagaba/swifthub)
 [![NYSC-Connect](https://github-readme-stats.vercel.app/api/pin/?username=ajahwisdomagaba&repo=NYSC-CONNECT&theme=react&hide_border=true&bg_color=0D1117&icon_color=1DA1F2&title_color=58A6FF)](https://github.com/ajahwisdomagaba/NYSC-CONNECT)
