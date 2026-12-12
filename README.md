@@ -205,23 +205,6 @@ live:        theswiftsms.com
 ---
 
 <!-- ============================================================ -->
-<!--                       FEATURED PROJECTS                      -->
-<!-- ============================================================ -->
-## 📌 Featured Projects
-
-<div align="center">
-
-[![SwiftSMS](https://github-readme-stats.vercel.app/api/pin/?username=ajahwisdomagaba&repo=SwiftSms&theme=react&hide_border=true&bg_color=0D1117&icon_color=f77f00&title_color=58A6FF)](https://github.com/ajahwisdomagaba/SwiftSms)
-[![SwiftHub](https://github-readme-stats.vercel.app/api/pin/?username=ajahwisdomagaba&repo=swifthub&theme=react&hide_border=true&bg_color=0D1117&icon_color=f67e03&title_color=58A6FF)](https://github.com/ajahwisdomagaba/swifthub)
-[![NYSC-Connect](https://github-readme-stats.vercel.app/api/pin/?username=ajahwisdomagaba&repo=NYSC-CONNECT&theme=react&hide_border=true&bg_color=0D1117&icon_color=1DA1F2&title_color=58A6FF)](https://github.com/ajahwisdomagaba/NYSC-CONNECT)
-[![Job Application Tracker](https://github-readme-stats.vercel.app/api/pin/?username=ajahwisdomagaba&repo=job-application-tracking&theme=react&hide_border=true&bg_color=0D1117&icon_color=1DA1F2&title_color=58A6FF)](https://github.com/ajahwisdomagaba/job-application-tracking)
-[![BudgetBasics](https://github-readme-stats.vercel.app/api/pin/?username=ajahwisdomagaba&repo=BudgetBasics&theme=react&hide_border=true&bg_color=0D1117&icon_color=1DA1F2&title_color=58A6FF)](https://github.com/ajahwisdomagaba/BudgetBasics)
-
-</div>
-
----
-
-<!-- ============================================================ -->
 <!--                  GITHUB METRICS & STATS                      -->
 <!-- ============================================================ -->
 ## 📊 GitHub Metrics & Stats Dashboard
