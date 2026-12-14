@@ -5,7 +5,7 @@
 
 # Ajah Wisdom Agaba
 
-#### Full-Stack Software Engineer · Computer Science Student
+#### Full-Stack Software Developer · Computer Science Student
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=750&height=50&lines=Full-Stack+Software+Engineer;Shipping+SwiftSMS+%E2%80%94+theswiftsms.com;Building+SwiftHub+%E2%80%94+gifting+%2B+wallet+commerce;React+%2B+Hono+%2B+Prisma+%2B+PostgreSQL;Backend+APIs+with+Node.js+%26+Django;TechCrush+Backend+Bootcamp+Graduate;Building+from+Lagos%2C+Nigeria" alt="Typing SVG" />
@@ -47,7 +47,7 @@
 
 ## 👋 Who I Am
 
-I'm **Ajah Wisdom Agaba** — a **full-stack software engineer** and **Computer Science** student at **Ambrose Ali University**, expected to graduate in **2027**. I work from **Lagos, Nigeria**.
+I'm **Ajah Wisdom Agaba** — a **Full-Stack Software Developer** and **Computer Science** student at **Ambrose Ali University**, expected to graduate in **2027**. I work from **Lagos, Nigeria**.
 
 I completed the **15-week TechCrush Backend Development Bootcamp** (finished **22 October 2026**, certificate **TEC-B38A1291**) and built **NYSC-Connect** as the bootcamp project. I'm currently shipping **[SwiftSMS](https://theswiftsms.com)** (verification, eSIM, proxies) and **[SwiftHub](https://github.com/ajahwisdomagaba/swifthub)** — a full-stack gifting commerce app (shop, wallet, admin, email flows) on React, Hono, Prisma, and PostgreSQL. Alongside that, I trained in full-stack development at **Aptech Education, Lekki**.
 
@@ -60,7 +60,7 @@ I also write technical notes, including a **JavaScript handbook** and an **Autom
 
 ```yaml
 name:        Ajah Wisdom Agaba
-role:        Full-Stack Software Engineer
+role:        Full-Stack Software Developer
 focus:       APIs · Auth · Commerce · Product
 base:        Lagos, Nigeria
 education:   B.Sc. Computer Science, 2027
