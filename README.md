@@ -8,7 +8,7 @@
 #### Full-Stack Software Developer · Computer Science Student
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=750&height=50&lines=Full-Stack+Software+Deeloper;Shipping+SwiftSMS+%E2%80%94+theswiftsms.com;Building+SwiftHub+%E2%80%94+gifting+%2B+wallet+commerce;React+%2B+Hono+%2B+Prisma+%2B+PostgreSQL;Backend+APIs+with+Node.js+%26+Django;TechCrush+Backend+Bootcamp+Graduate;Building+from+Lagos%2C+Nigeria" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=750&height=50&lines=Full-Stack+Software+Developer;Shipping+SwiftSMS+%E2%80%94+theswiftsms.com;Building+SwiftHub+%E2%80%94+gifting+%2B+wallet+commerce;React+%2B+Hono+%2B+Prisma+%2B+PostgreSQL;Backend+APIs+with+Node.js+%26+Django;3x TechCrush+Backend+Bootcamp+Graduate;Building+from+Lagos%2C+Nigeria" alt="Typing SVG" />
 </a>
 
 </div>
