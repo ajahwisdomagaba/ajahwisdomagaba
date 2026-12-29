@@ -8,7 +8,7 @@
 #### Full-Stack Software Developer · Computer Science Student
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=750&height=50&lines=Full-Stack+Software+Developer;Shipping+SwiftSMS+%E2%80%94+theswiftsms.com;Building+SwiftHub+%E2%80%94+Gifting+%2B+Wallet+Commerce;React+%2B+Hono+%2B+Prisma+%2B+PostgreSQL;Backend+APIs+with+Node.js+%26+Django;3x+TechCrush+Backend+Bootcamp+Graduate;Building+from+Lagos%2C+Nigeria" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=750&height=50&lines=Full-Stack+Software+Developer;Shipping+SwiftSMS+%E2%80%94+theswiftsms.com;Building+SwiftHub+%E2%80%94+Gifting+%2B+Wallet+Commerce;React+%2B+Hono+%2B+Prisma+%2B+PostgreSQL;Backend+APIs+with+Node.js+%26+Django;Protech+Rise+Azure+Capstone;Google+Project+Management+on+Coursera;3x+TechCrush+Backend+Bootcamp+Graduate;Building+from+Lagos%2C+Nigeria" alt="Typing SVG" />
 </a>
 
 </div>
@@ -49,7 +49,7 @@
 
 I'm **Ajah Wisdom Agaba** — a **Full-Stack Software Developer** and **Computer Science** student at **Ambrose Ali University**, expected to graduate in **2027**. I work from **Lagos, Nigeria**.
 
-I completed the **15-week TechCrush Backend Development Bootcamp** (finished **22 October 2026**, certificate **TEC-B38A1291**) and built **NYSC-Connect** as the bootcamp project. I'm currently shipping **[SwiftSMS](https://theswiftsms.com)** (verification, eSIM, proxies) and **[SwiftHub](https://github.com/ajahwisdomagaba/swifthub)** — a full-stack gifting commerce app (shop, wallet, admin, email flows) on React, Hono, Prisma, and PostgreSQL. Alongside that, I trained in full-stack development at **Aptech Education, Lekki**.
+I completed the **15-week TechCrush Backend Development Bootcamp** (finished **22 October 2026**, certificate **TEC-B38A1291**) and built **NYSC-Connect** as the bootcamp project. I also completed the **Protech Rise Cohort 1 Azure capstone** and Google’s **Foundations of Project Management** course on Coursera ([verify](https://coursera.org/verify/NVNTADCJRWOZ)). I'm currently shipping **[SwiftSMS](https://theswiftsms.com)** (verification, eSIM, proxies) and **[SwiftHub](https://github.com/ajahwisdomagaba/swifthub)** — a full-stack gifting commerce app (shop, wallet, admin, email flows) on React, Hono, Prisma, and PostgreSQL. Alongside that, I trained in full-stack development at **Aptech Education, Lekki**.
 
 I also write technical notes, including a **JavaScript handbook** and an **Automata Theory study guide**.
 
@@ -61,13 +61,15 @@ I also write technical notes, including a **JavaScript handbook** and an **Autom
 ```yaml
 name:        Ajah Wisdom Agaba
 role:        Full-Stack Software Developer
-focus:       APIs · Auth · Commerce · Product
+focus:       APIs · Auth · Commerce · Cloud · Product
 base:        Lagos, Nigeria
 education:   B.Sc. Computer Science, 2027
 bootcamp:    TechCrush Backend, 15 weeks
+cloud:       Protech Rise Azure capstone
+certificate: Google PM · Coursera
 building:    SwiftSMS · SwiftHub
 experience:  Aptech · SwiftSMS
-stack:       React · Hono · Prisma · Node · Django
+stack:       React · Hono · Prisma · Node · Django · Azure
 live:        theswiftsms.com
 ```
 
@@ -93,6 +95,7 @@ live:        theswiftsms.com
 - 📋 **Job application tracker** — six-stage lifecycle with seeker and recruiter access
 - 📝 **Django blog** — authenticated publishing, roles, and an admin
 - 💰 **BudgetBasics** — student finance tools that stay in the browser
+- ☁️ **Protech Rise Azure Capstone** — Linux VM, Blob Storage, App Service, monitoring, and backup
 
 </td>
 <td width="50%" valign="top">
@@ -177,6 +180,9 @@ live:        theswiftsms.com
 ![Docker](https://img.shields.io/badge/Docker-1A1A2E?style=flat-square&logo=docker&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-1A1A2E?style=flat-square&logo=amazonaws&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-1A1A2E?style=flat-square&logo=microsoftazure&logoColor=white)
+![Azure CLI](https://img.shields.io/badge/Azure%20CLI-1A1A2E?style=flat-square&logo=microsoftazure&logoColor=white)
+![Project Management](https://img.shields.io/badge/Project%20Management-1A1A2E?style=flat-square)
+![Coursera](https://img.shields.io/badge/Coursera-1A1A2E?style=flat-square&logo=coursera&logoColor=white)
 
 </div>
 
@@ -263,6 +269,7 @@ live:        theswiftsms.com
 
 ### 🛠️ Experience
 🏫 **Aptech Education, Lekki** — full-stack trainee, Jun–Nov 2026 <br>
+☁️ **Protech Rise** — Azure capstone, Cohort 1 <br>
 🎁 **SwiftHub** — full-stack gifting commerce (in progress) <br>
 🎨 **SwiftSMS** — freelance design and web development, Jan 2026–present <br>
 🔌 **NYSC-Connect** — bootcamp backend project <br>
@@ -275,6 +282,9 @@ live:        theswiftsms.com
 🎓 **TechCrush Backend Bootcamp** <br>
 📜 15 weeks · completed 22 Oct 2026 <br>
 🪪 Certificate **TEC-B38A1291** <br>
+☁️ **Protech Rise Azure Capstone** · Cohort 1 <br>
+📘 **Google · Coursera** Foundations of Project Management <br>
+🗓️ Completed 23 Dec 2026 · [verify](https://coursera.org/verify/NVNTADCJRWOZ) <br>
 🎯 B.Sc. Computer Science, expected **2027**
 
 </td>
